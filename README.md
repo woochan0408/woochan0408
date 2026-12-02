@@ -1,8 +1,8 @@
 # 정우찬
 
-**AI · Infrastructure Engineer**
+**AI · Infrastructure Engineer**&nbsp; · &nbsp;`woochan0408@naver.com`
 
-<a href="https://woochan0408.github.io/"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;<a href="https://woochan0408.github.io/algorithm-solutions/"><img src="assets/link-practice.svg" height="34" alt="코테 연습장"></a>&nbsp;<a href="https://velog.io/@tesabel/"><img src="assets/link-velog.svg" height="34" alt="Velog"></a>&nbsp;<a href="mailto:woochan0408@naver.com"><img src="assets/link-email.svg" height="34" alt="woochan0408@naver.com"></a>
+<a href="https://woochan0408.github.io/"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;<a href="https://woochan0408.github.io/algorithm-solutions/"><img src="assets/link-practice.svg" height="34" alt="코테 연습장"></a>&nbsp;<a href="https://velog.io/@tesabel/"><img src="assets/link-velog.svg" height="34" alt="Velog"></a>
 
 > [!NOTE]
 > 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계해 운영하고 있습니다.
