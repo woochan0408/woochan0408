@@ -7,6 +7,12 @@
 
 <a href="https://woochan0408.github.io/"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;<a href="https://woochan0408.github.io/algorithm-solutions/"><img src="assets/link-practice.svg" height="34" alt="코테 연습장"></a>&nbsp;<a href="https://velog.io/@tesabel/"><img src="assets/link-velog.svg" height="34" alt="Velog"></a>
 
+**Contact**
+
+```text
+woochan0408@naver.com
+```
+
 ## 프로젝트
 
 <img src="assets/icon-yuribyeong.png" width="56" align="left" alt="유리병일기 아이콘">
@@ -66,9 +72,3 @@ AI 고양이와 대화하며 일기를 쓰는 앱. iOS·Android 출시, MAU 4,00
 **Frontend**&nbsp; <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
 
 **Tools**&nbsp; <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="assets/tech-codex.svg" alt="Codex"> <img src="assets/tech-vs-code.svg" alt="VS Code">
-
-## Contact
-
-```text
-woochan0408@naver.com
-```
