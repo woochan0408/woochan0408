@@ -3,7 +3,7 @@
 **AI · Infrastructure Engineer**
 
 > [!NOTE]
-> 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계하고 운영해 왔습니다.
+> 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계해 운영하고 있습니다.
 
 [woochan0408.github.io](https://woochan0408.github.io/) · [woochan0408@naver.com](mailto:woochan0408@naver.com) · [velog.io/@tesabel](https://velog.io/@tesabel/)
 
