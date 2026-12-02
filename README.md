@@ -32,7 +32,7 @@
       강의 녹음과 교안을 연결해 슬라이드별 복습을 돕는 서비스.
       <ul>
         <li>LLM 문맥 매핑 알고리즘 설계·구현</li>
-        <li>프론트엔드와 백엔드 매핑 파이프라인 개발</li>
+        <li>프론트엔드 개발</li>
       </ul>
       <a href="https://github.com/2025capstoneDesign/capstone-FE">프론트엔드 코드</a> · <a href="https://github.com/2025capstoneDesign/capstone-BE">백엔드 코드</a>
     </td>
