@@ -2,7 +2,8 @@
 
 **AI · Infrastructure Engineer**
 
-MAU 4,000명 규모의 AI 서비스 유리병일기를 운영합니다. 설계 과정과 수치의 근거는 [포트폴리오](https://woochan0408.github.io/)에 정리했습니다.
+> [!NOTE]
+> 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계하고 운영해 왔습니다.
 
 [woochan0408.github.io](https://woochan0408.github.io/) · [woochan0408@naver.com](mailto:woochan0408@naver.com) · [velog.io/@tesabel](https://velog.io/@tesabel/)
 
