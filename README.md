@@ -1,105 +1,68 @@
-<div align="center">
+<a href="https://woochan0408.github.io/"><img src="assets/banner-dark.png" alt="정우찬 — AI · Infrastructure Engineer. MAU 4,000명 규모의 AI 서비스 유리병일기를 운영합니다." width="100%"></a>
 
-<!-- Header -->
-![header](https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Woochan%20Jeong&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descSize=18&descAlign=50&descAlignY=55&color=0:1e3c72,100:2a5298)
+<p align="center">
+  <a href="https://woochan0408.github.io/"><img src="https://img.shields.io/badge/포트폴리오-woochan0408.github.io-14506b?style=for-the-badge" alt="포트폴리오"></a>
+  <a href="mailto:woochan0408@naver.com"><img src="https://img.shields.io/badge/Email-woochan0408@naver.com-2b3137?style=for-the-badge&logo=maildotru&logoColor=white" alt="이메일"></a>
+  <a href="https://velog.io/@tesabel/"><img src="https://img.shields.io/badge/Velog-tesabel-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"></a>
+</p>
 
-<!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2A5298&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer;Always+Learning+New+Things)](https://git.io/typing-svg)
+소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계하고 운영해 왔습니다. 설계 과정과 수치의 근거는 [포트폴리오](https://woochan0408.github.io/)에 정리했습니다.
 
-</div>
+## 프로젝트
 
----
+<table>
+  <tr>
+    <td width="96" align="center" valign="top"><img src="assets/yuribyeong.png" width="72" alt="유리병일기 아이콘"></td>
+    <td valign="top">
+      <b>유리병일기</b> · 2026.04 ~ 현재 · 소프트웨어마에스트로<br>
+      AI 고양이와 대화하며 일기를 쓰는 앱. iOS·Android 출시, MAU 4,000+.
+      <ul>
+        <li>AI 평가 루프 설계로 사용자 긍정 피드백 <b>71.4% → 96.3%</b></li>
+        <li>프롬프트 캐시 구조 개선으로 일반 채팅 입력 비용 <b>44% 절감</b></li>
+        <li>인프라 이전으로 AWS 비용 <b>약 68% 절감</b></li>
+        <li>LLM 서버 장애 대응 및 복구 로직, 서버 한 대에서 블루/그린 무중단 배포</li>
+      </ul>
+      <a href="https://apps.apple.com/kr/app/id6790059987">App Store</a> · 코드는 팀 비공개 저장소에 있습니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top"><img src="assets/pilgi.png" width="72" alt="필기요정 아이콘"></td>
+    <td valign="top">
+      <b>필기요정</b> · 2025.03 ~ 2025.06 · 졸업 프로젝트<br>
+      강의 녹음과 교안을 연결해 슬라이드별 복습을 돕는 서비스.
+      <ul>
+        <li>LLM 문맥 매핑으로 슬라이드 매핑 정확도 <b>15% → 86%</b></li>
+        <li>프론트엔드와 백엔드 매핑 파이프라인 개발</li>
+      </ul>
+      <a href="https://github.com/2025capstoneDesign/capstone-FE">프론트엔드 코드</a> · <a href="https://github.com/2025capstoneDesign/capstone-BE">백엔드 코드</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">🏆</td>
+    <td valign="top">
+      <b>오늘한장</b> · 2025.09 ~ 2025.11 · 2025 전국 대학생 SW 창업 아이디어톤<br>
+      손글씨 노트를 AI로 디지털화해 복습으로 이어 주는 학습 플랫폼 아이디어.
+      <ul>
+        <li>800+팀 중 15팀에 선정, <b>도전상 수상</b></li>
+        <li>OpenCV 기반 노트 레이아웃 분석, OCR → LLM 정제 파이프라인 구축</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## 👨‍💻 About Me
+## 기술
 
-```yaml
-Name: Woochan Jeong
-Location: Seoul, South Korea
-University: Chung-Ang University (Software Engineering)
-MBTI: INFJ
-Contact: woochan0408@naver.com
-blog: https://velog.io/@tesabel/
-```
-
-<br>
-
-<div align="center">
-
-[![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@tesabel/)
-
-</div>
-
-<br>
-
-## 🚀 Current Project
-
-<div align="center">
-
-| Project | Role | Description | Link |
-|:-------:|:----:|:-----------:|:----:|
-| IF / IMS ROI Alignment | Developer | Tool for locating the corresponding region of an ROI within a large IF full image (IF-IF & IF-IMS matching) | [![Repository](https://img.shields.io/badge/Repository-2A5298?style=for-the-badge&logo=github&logoColor=white)](https://github.com/woochan0408/if-ims-roi-alignment) |
-| Algorithm Solutions | - | Coding test practice & algorithm study | [![Repository](https://img.shields.io/badge/Repository-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/woochan0408/algorithm-solutions) |
-| Daily One Page | Full-Stack Developer | Building a habit-forming daily journaling app | [![Repository](https://img.shields.io/badge/Repository-2A5298?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daily-one-page) |
-
-</div>
-
----
-
-## ✅ Completed Projects
-
-<div align="center">
-
-| Project | Tech Stack | Link |
-|:-------:|:----------:|:----:|
-| **필기요정 AI** | `Flask` `React` | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2025capstoneDesign/capstone-FE) |
-| **Walk-All** | `React Native` `Expo` | [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cau-2024capstone/WalkAll-FE) |
-
-</div>
-
-> **필기요정 AI** - Links lecture audio to slides for efficient, focused review  
-> **Walk-All** - Generates personalized walking routes
-
----
-
-## 🛠 Tech Stack
-
-| Category | Skills |
-|:---:|:---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) |
-| **Backend** | ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-2E86AB?style=for-the-badge&logo=flask&logoColor=white) |
-| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-5B9DC8?style=for-the-badge&logo=sqlite&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
-
----
-
-## 🎯 Goals & Achievements
-
-#### Completed
-- ✓ Graduate from Chung-Ang University
-- ✓ AI-SW Startup Award
-- ✓ LG Aimers 7th
-- ✓ TOPCIT Level 3
-- ✓ TOEIC Speaking IM3
-
-#### In Progress
-- ◐ AI·SW Maestro 17th
-- ◐ 정보처리기사 취득
-- ◐ TOEIC Speaking IH
-
-#### Target
-- ○ Career in Financial Sector
-
----
-
-<div align="center">
-
-### 💭 Quote
-
-*"Study not for others, but to shape the best version of yourself"*
-
-<br>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1e3c72,100:2a5298)
-
-</div>
+<table>
+  <tr>
+    <td><b>Infra</b></td>
+    <td><img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX"> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td><img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/Langfuse-0A60B5?style=flat-square" alt="Langfuse"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-555555?style=flat-square" alt="Codex"></td>
+  </tr>
+</table>
