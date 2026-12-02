@@ -31,7 +31,7 @@
       <b>필기요정</b> · 2025.03 ~ 2025.06 · 졸업 프로젝트<br>
       강의 녹음과 교안을 연결해 슬라이드별 복습을 돕는 서비스.
       <ul>
-        <li>LLM 문맥 매핑으로 슬라이드 매핑 정확도 <b>15% → 86%</b></li>
+        <li>LLM 문맥 매핑 알고리즘 설계·구현</li>
         <li>프론트엔드와 백엔드 매핑 파이프라인 개발</li>
       </ul>
       <a href="https://github.com/2025capstoneDesign/capstone-FE">프론트엔드 코드</a> · <a href="https://github.com/2025capstoneDesign/capstone-BE">백엔드 코드</a>
