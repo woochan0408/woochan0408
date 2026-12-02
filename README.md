@@ -5,12 +5,7 @@
 > [!NOTE]
 > 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계해 운영하고 있습니다.
 
-```yaml
-Portfolio: woochan0408.github.io
-Coding Test: woochan0408.github.io/algorithm-solutions
-Velog: velog.io/@tesabel
-Email: woochan0408@naver.com
-```
+<a href="https://woochan0408.github.io/"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;<a href="https://woochan0408.github.io/algorithm-solutions/"><img src="assets/link-practice.svg" height="34" alt="코테 연습장"></a>&nbsp;<a href="https://velog.io/@tesabel/"><img src="assets/link-velog.svg" height="34" alt="Velog"></a>
 
 ## 프로젝트
 
@@ -62,12 +57,18 @@ AI 고양이와 대화하며 일기를 쓰는 앱. iOS·Android 출시, MAU 4,00
 
 ## 기술
 
-**AI**&nbsp; <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/Langfuse-0A60B5?style=flat-square" alt="Langfuse"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+**AI**&nbsp; <img src="assets/tech-openai-api.svg" alt="OpenAI API"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="assets/tech-langfuse.svg" alt="Langfuse"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
 
 **Backend**&nbsp; <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white" alt="Flask">
 
-**Infra**&nbsp; <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX"> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"> <img src="https://img.shields.io/badge/Loki-F5A800?style=flat-square" alt="Loki">
+**Infra**&nbsp; <img src="assets/tech-aws.svg" alt="AWS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX"> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"> <img src="assets/tech-loki.svg" alt="Loki">
 
 **Frontend**&nbsp; <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
 
-**Tools**&nbsp; <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-555555?style=flat-square" alt="Codex"> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code">
+**Tools**&nbsp; <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="assets/tech-codex.svg" alt="Codex"> <img src="assets/tech-vs-code.svg" alt="VS Code">
+
+## Contact
+
+```text
+woochan0408@naver.com
+```
