@@ -5,7 +5,7 @@
 > [!NOTE]
 > 소프트웨어마에스트로 3인 팀의 인프라·AI 리드로서, AWS 인프라 구축부터 LLM 응답 파이프라인, 평가 루프까지 직접 설계해 운영하고 있습니다.
 
-[woochan0408.github.io](https://woochan0408.github.io/) · [woochan0408@naver.com](mailto:woochan0408@naver.com) · [velog.io/@tesabel](https://velog.io/@tesabel/)
+<a href="https://woochan0408.github.io/"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=flat-square&logo=githubpages&logoColor=white" height="24" alt="Portfolio"></a> <a href="https://woochan0408.github.io/algorithm-solutions/"><img src="https://img.shields.io/badge/%EC%BD%94%ED%85%8C_%EC%97%B0%EC%8A%B5%EC%9E%A5-2F9E55?style=flat-square&logo=python&logoColor=white" height="24" alt="코테 연습장"></a> <a href="https://velog.io/@tesabel/"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" height="24" alt="Velog"></a> <a href="mailto:woochan0408@naver.com"><img src="https://img.shields.io/badge/Email-57606A?style=flat-square&logo=maildotru&logoColor=white" height="24" alt="Email"></a>
 
 ## 프로젝트
 
